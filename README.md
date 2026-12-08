@@ -7,5 +7,5 @@
 From this folder:
 
 ```
-python3 clean.py
+python3 capstone_ananya.py
 ```
